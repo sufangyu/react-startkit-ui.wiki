@@ -1,0 +1,1 @@
+Mixins: http://khan.github.io/react-components/#modal
